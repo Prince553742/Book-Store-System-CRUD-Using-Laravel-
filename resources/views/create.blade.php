@@ -14,24 +14,24 @@
         <div class="center">
             <div class="container22">
                 <div class="cons11">
-                    <h3>Create Character</h3>
+                    <h3>ADD BOOK</h3>
                 </div>
                 <form action="/character" method="POST" class="form">
                     @csrf
                     <div>
-                        <label for="name">Name</label>
+                        <label for="name">Borrower's Name</label>
                         <input type="text" name="name" placeholder="Name" required>
                     </div>
                     <div>
-                        <label for="power">Power</label>
+                        <label for="power">Book Title</label>
                         <input type="text" name="power" placeholder="Power" required>
                     </div>
                     <div>
-                        <label for="universes">Universe</label>
+                        <label for="universes">Status</label>
                         <input type="text" name="universe" placeholder="Universe" required>
                     </div>        
                     <div class="forbtn">
-                        <button class="addbtn">Add Character</button>   
+                        <button class="addbtn">Add Book</button>   
                         <button class="cancelbtn">Cancel</button>    
                     </div>         
                 </form>

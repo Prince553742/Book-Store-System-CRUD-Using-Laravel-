@@ -9,22 +9,22 @@
     
     <body>
         <div class="container1">
-            <h1>Character Dictionary</h1>
+            <h1>Book Borrow Log</h1>
         </div>
         <div class="center">
             <div class="container2">
                 <div class="cons1">
-                    <h3>Characters</h3>
-                    <a href="/character/create" class="createchracterbtn">Create Character</a>
+                    <h3>Books</h3>
+                    <a href="/character/create" class="createchracterbtn">Borrow Book</a>
                 </div>
 
                 <div class="loop">
                     @foreach ($characs as $charac) 
                         <div class="insideloop">
                             <div class="container3">
-                                <h3>{{$charac->name}}</h3>
-                                <p class="p1">{{$charac->power}}</p>
-                                <p class="p2">{{$charac->universe}}</p>
+                                <h3>Borrower Name: {{$charac->name}}</h3>
+                                <p class="p1">Book Title: {{$charac->power}}</p>
+                                <p class="p2">Return Status {{$charac->universe}}</p>
                             </div>
                             <div class="container4">
                                 <a href="/development/{{ $charac->id }}/edit" class="edit">EDIT</a>

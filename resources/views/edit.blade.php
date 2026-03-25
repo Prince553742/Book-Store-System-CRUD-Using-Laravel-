@@ -21,20 +21,20 @@
                     @method('PUT')
                     
                     <div>
-                        <label>Name</label>
+                        <label>Borrower's Name</label>
                         <input type="text" name="name" value="{{ $charac->name }}" required>
                     </div>
                     <div>
-                        <label>Power</label>
+                        <label>Book Title</label>
                         <input type="text" name="power" value="{{ $charac->power }}" required>
                     </div>                
                     <div>
-                        <label>Universe</label>
+                        <label>Status</label>
                         <input type="text" name="universe" value="{{ $charac->universe }}" required>
                     </div>
                     
                     <div class="forbtn">
-                        <button type="submit" class="addbtn">Update Character</button>
+                        <button type="submit" class="addbtn">Update Book</button>
                         <a href="/" class="cancelbtn" style="text-decoration: none; padding: 5px; border: 1px solid #ccc; background: #eee; color: black; font-size: 13px;">Cancel</a>
                     </div>
                 </form>
